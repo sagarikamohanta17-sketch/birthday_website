@@ -1,0 +1,2748 @@
+/* ==========================================================
+   HAPPY BIRTHDAY BABA ❤️
+   STYLE.CSS
+   Part 1
+   ========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    color:#123456;
+
+    min-height:100vh;
+
+    background:linear-gradient(-45deg,
+    #dff6ff,
+    #ffffff,
+    #cfe8ff,
+    #b8dcff);
+
+    background-size:400% 400%;
+
+    animation:bgAnimation 15s ease infinite;
+
+}
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ================================= */
+
+.background-animation{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+background:
+
+radial-gradient(circle at 20% 20%,
+rgba(255,255,255,.35),
+transparent 30%),
+
+radial-gradient(circle at 80% 30%,
+rgba(180,220,255,.35),
+transparent 30%),
+
+radial-gradient(circle at 50% 80%,
+rgba(255,255,255,.25),
+transparent 35%);
+
+z-index:-2;
+
+}
+
+/* ================================= */
+
+.glass-card{
+
+width:min(900px,92%);
+
+margin:70px auto;
+
+padding:45px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.35);
+
+backdrop-filter:blur(18px);
+
+-webkit-backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.45);
+
+box-shadow:
+
+0 20px 60px rgba(0,0,0,.15),
+
+0 0 40px rgba(255,255,255,.3);
+
+text-align:center;
+
+transition:.5s;
+
+}
+
+.glass-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+
+0 25px 70px rgba(0,0,0,.2);
+
+}
+
+/* ================================= */
+
+h1{
+
+font-size:3rem;
+
+font-family:'Great Vibes',cursive;
+
+color:#0d5cab;
+
+margin-bottom:20px;
+
+}
+
+h2{
+
+margin:15px 0;
+
+font-weight:600;
+
+color:#0f4e8d;
+
+}
+
+h3{
+
+font-weight:600;
+
+margin-bottom:10px;
+
+color:#1d6cb5;
+
+}
+
+p{
+
+font-size:1.08rem;
+
+line-height:1.9;
+
+margin-bottom:15px;
+
+}
+
+/* ================================= */
+
+.signature{
+
+font-family:'Great Vibes',cursive;
+
+font-size:2rem;
+
+color:#0f73d9;
+
+}
+
+/* ================================= */
+
+.start-btn,
+.next-btn,
+.birthday-btn,
+.secondary-btn{
+
+display:inline-block;
+
+padding:16px 38px;
+
+margin:12px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+border:none;
+
+cursor:pointer;
+
+font-size:1rem;
+
+font-weight:600;
+
+transition:.35s;
+
+}
+
+/* Main Button */
+
+.start-btn,
+.next-btn,
+.birthday-btn{
+
+background:linear-gradient(135deg,
+#3a8dff,
+#6cb8ff);
+
+color:white;
+
+box-shadow:
+
+0 10px 25px rgba(58,141,255,.35);
+
+}
+
+.start-btn:hover,
+.next-btn:hover,
+.birthday-btn:hover{
+
+transform:translateY(-4px) scale(1.05);
+
+box-shadow:
+
+0 15px 30px rgba(58,141,255,.5);
+
+}
+
+/* Secondary Button */
+
+.secondary-btn{
+
+background:white;
+
+color:#0c66c2;
+
+border:2px solid #4aa6ff;
+
+}
+
+.secondary-btn:hover{
+
+background:#4aa6ff;
+
+color:white;
+
+}
+
+/* ================================= */
+
+.music-btn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+z-index:999;
+
+padding:15px 22px;
+
+border:none;
+
+border-radius:50px;
+
+background:#2d8cff;
+
+color:white;
+
+cursor:pointer;
+
+font-weight:600;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+transition:.3s;
+
+}
+
+.music-btn:hover{
+
+transform:scale(1.08);
+
+}
+
+/* ================================= */
+
+.footer-text{
+
+text-align:center;
+
+padding:40px 20px;
+
+font-size:1rem;
+
+color:#0d5cab;
+
+}
+
+.footer-text strong{
+
+font-size:1.4rem;
+
+}
+
+/* ================================= */
+
+textarea{
+
+width:100%;
+
+padding:18px;
+
+border-radius:18px;
+
+border:none;
+
+outline:none;
+
+font-size:1rem;
+
+resize:none;
+
+background:rgba(255,255,255,.8);
+
+box-shadow:0 5px 15px rgba(0,0,0,.12);
+
+}
+
+/* ================================= */
+
+input{
+
+padding:14px;
+
+width:260px;
+
+border:none;
+
+border-radius:15px;
+
+font-size:1rem;
+
+outline:none;
+
+background:white;
+
+box-shadow:0 4px 10px rgba(0,0,0,.12);
+
+}
+
+/* ================================= */
+
+img{
+
+width:100%;
+
+display:block;
+
+border-radius:18px;
+
+}
+
+/* ================================= */
+
+.hidden{
+
+display:none;
+
+}
+
+.center{
+
+text-align:center;
+
+}
+/* ==========================================================
+   STYLE.CSS
+   Part 2
+   Floating Hearts • Balloons • Sparkles • Stars
+   ========================================================== */
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+.hearts{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+.hearts span{
+
+position:absolute;
+
+font-size:26px;
+
+opacity:.7;
+
+animation:floatHeart 16s linear infinite;
+
+}
+
+.hearts span:nth-child(1){
+
+left:8%;
+animation-delay:0s;
+
+}
+
+.hearts span:nth-child(2){
+
+left:20%;
+animation-delay:3s;
+
+}
+
+.hearts span:nth-child(3){
+
+left:34%;
+animation-delay:5s;
+
+}
+
+.hearts span:nth-child(4){
+
+left:48%;
+animation-delay:8s;
+
+}
+
+.hearts span:nth-child(5){
+
+left:66%;
+animation-delay:10s;
+
+}
+
+.hearts span:nth-child(6){
+
+left:82%;
+animation-delay:13s;
+
+}
+
+.hearts span:nth-child(7){
+
+left:92%;
+animation-delay:15s;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:
+
+translateY(110vh)
+
+rotate(0deg)
+
+scale(.7);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:.9;
+
+}
+
+50%{
+
+transform:
+
+translateY(40vh)
+
+rotate(180deg)
+
+scale(1);
+
+}
+
+100%{
+
+transform:
+
+translateY(-20vh)
+
+rotate(360deg)
+
+scale(1.3);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+   SPARKLES
+=========================== */
+
+.sparkles{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.sparkles span{
+
+position:absolute;
+
+font-size:20px;
+
+animation:twinkle 4s infinite;
+
+}
+
+.sparkles span:nth-child(1){
+
+top:8%;
+left:12%;
+
+}
+
+.sparkles span:nth-child(2){
+
+top:18%;
+left:78%;
+
+}
+
+.sparkles span:nth-child(3){
+
+top:55%;
+left:22%;
+
+}
+
+.sparkles span:nth-child(4){
+
+top:72%;
+left:82%;
+
+}
+
+.sparkles span:nth-child(5){
+
+top:38%;
+left:60%;
+
+}
+
+.sparkles span:nth-child(6){
+
+top:85%;
+left:42%;
+
+}
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.2;
+
+transform:scale(.4);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.5);
+
+}
+
+100%{
+
+opacity:.2;
+
+transform:scale(.4);
+
+}
+
+}
+
+/* ===========================
+   STARS
+=========================== */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+top:0;
+
+left:0;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.stars span{
+
+position:absolute;
+
+font-size:18px;
+
+animation:shine 5s infinite;
+
+}
+
+.stars span:nth-child(1){
+
+left:10%;
+top:30%;
+
+}
+
+.stars span:nth-child(2){
+
+left:30%;
+top:8%;
+
+}
+
+.stars span:nth-child(3){
+
+left:55%;
+top:78%;
+
+}
+
+.stars span:nth-child(4){
+
+left:72%;
+top:18%;
+
+}
+
+.stars span:nth-child(5){
+
+left:88%;
+top:48%;
+
+}
+
+.stars span:nth-child(6){
+
+left:42%;
+top:60%;
+
+}
+
+@keyframes shine{
+
+0%{
+
+opacity:.2;
+
+transform:rotate(0deg);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:rotate(180deg) scale(1.4);
+
+}
+
+100%{
+
+opacity:.2;
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* ===========================
+   FLOATING BALLOONS
+=========================== */
+
+.balloons{
+
+position:fixed;
+
+left:0;
+
+bottom:-250px;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.balloon{
+
+position:absolute;
+
+width:70px;
+
+height:90px;
+
+border-radius:50% 50% 45% 45%;
+
+animation:balloonFloat 18s linear infinite;
+
+}
+
+/* Balloon Knot */
+
+.balloon::before{
+
+content:"";
+
+position:absolute;
+
+bottom:-8px;
+
+left:30px;
+
+width:10px;
+
+height:10px;
+
+background:inherit;
+
+transform:rotate(45deg);
+
+}
+
+/* Balloon String */
+
+.balloon::after{
+
+content:"";
+
+position:absolute;
+
+top:90px;
+
+left:34px;
+
+width:2px;
+
+height:110px;
+
+background:#999;
+
+}
+
+/* Colors */
+
+.balloon.blue{
+
+background:#3f9dff;
+
+}
+
+.balloon.white{
+
+background:#ffffff;
+
+border:2px solid #d5e8ff;
+
+}
+
+.balloon.sky{
+
+background:#8fd4ff;
+
+}
+
+/* Positions */
+
+.balloon:nth-child(1){
+
+left:8%;
+
+animation-delay:0s;
+
+}
+
+.balloon:nth-child(2){
+
+left:30%;
+
+animation-delay:4s;
+
+}
+
+.balloon:nth-child(3){
+
+left:52%;
+
+animation-delay:8s;
+
+}
+
+.balloon:nth-child(4){
+
+left:74%;
+
+animation-delay:12s;
+
+}
+
+.balloon:nth-child(5){
+
+left:90%;
+
+animation-delay:16s;
+
+}
+
+@keyframes balloonFloat{
+
+0%{
+
+transform:
+
+translateY(0)
+
+rotate(-4deg);
+
+}
+
+50%{
+
+transform:
+
+translateY(-55vh)
+
+translateX(20px)
+
+rotate(4deg);
+
+}
+
+100%{
+
+transform:
+
+translateY(-125vh)
+
+translateX(-20px)
+
+rotate(-4deg);
+
+}
+
+}
+
+/* ===========================
+   PAGE INTRO ANIMATION
+=========================== */
+
+.glass-card{
+
+animation:fadeUp 1.2s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+/* ===========================
+   HOVER EFFECTS
+=========================== */
+
+img{
+
+transition:.5s;
+
+}
+
+img:hover{
+
+transform:scale(1.05);
+
+}
+
+button:hover,
+a:hover{
+
+filter:brightness(108%);
+
+}
+/* ==========================================================
+   STYLE.CSS
+   Part 3
+   Birthday Cake • Candle • Gift Cards
+   ========================================================== */
+
+/* ===========================
+        CAKE PAGE
+=========================== */
+
+.cake-container{
+
+text-align:center;
+
+padding:50px;
+
+}
+
+.cake-title{
+
+font-size:3.5rem;
+
+margin-bottom:20px;
+
+}
+
+.cake-text{
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+/* ===========================
+          BIRTHDAY CAKE
+=========================== */
+
+.cake{
+
+position:relative;
+
+width:320px;
+
+height:300px;
+
+margin:50px auto;
+
+}
+
+/* Cake Plate */
+
+.plate{
+
+position:absolute;
+
+bottom:0;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:340px;
+
+height:22px;
+
+border-radius:50px;
+
+background:#d8eaff;
+
+box-shadow:
+
+0 8px 25px rgba(0,0,0,.15);
+
+}
+
+/* Cake Layers */
+
+.layer{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+border-radius:20px;
+
+background:linear-gradient(
+
+180deg,
+
+#ffe2ef,
+
+#ffd4e8
+
+);
+
+box-shadow:
+
+0 8px 18px rgba(0,0,0,.12);
+
+}
+
+.bottom-layer{
+
+bottom:20px;
+
+width:280px;
+
+height:90px;
+
+}
+
+.middle-layer{
+
+bottom:95px;
+
+width:230px;
+
+height:75px;
+
+}
+
+.top-layer{
+
+bottom:160px;
+
+width:180px;
+
+height:60px;
+
+}
+
+/* Icing */
+
+.icing{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:18px;
+
+background:white;
+
+border-radius:18px 18px 10px 10px;
+
+}
+
+.icing::after{
+
+content:"";
+
+position:absolute;
+
+width:100%;
+
+height:18px;
+
+top:8px;
+
+background:
+
+radial-gradient(circle,
+white 35%,
+transparent 36%)
+
+repeat-x;
+
+background-size:28px 18px;
+
+}
+
+/* ===========================
+           CANDLE
+=========================== */
+
+.candle{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+bottom:220px;
+
+width:18px;
+
+height:65px;
+
+background:
+
+repeating-linear-gradient(
+
+45deg,
+
+#5aaeff,
+
+#5aaeff 8px,
+
+white 8px,
+
+white 16px
+
+);
+
+border-radius:10px;
+
+}
+
+.wick{
+
+position:absolute;
+
+top:-8px;
+
+left:7px;
+
+width:3px;
+
+height:10px;
+
+background:#444;
+
+}
+
+/* ===========================
+            FLAME
+=========================== */
+
+.flame{
+
+position:absolute;
+
+top:-28px;
+
+left:-8px;
+
+width:34px;
+
+height:34px;
+
+background:
+
+radial-gradient(circle,
+
+#fff4b5,
+
+#ffcc33,
+
+#ff8f00);
+
+border-radius:50% 50% 50% 0;
+
+transform:rotate(-45deg);
+
+animation:flicker .35s infinite alternate;
+
+box-shadow:
+
+0 0 30px orange,
+
+0 0 50px gold;
+
+}
+
+@keyframes flicker{
+
+0%{
+
+transform:
+
+rotate(-45deg)
+
+scale(.95);
+
+}
+
+100%{
+
+transform:
+
+rotate(-45deg)
+
+scale(1.08);
+
+}
+
+}
+
+/* Flame disappears */
+
+.flame.off{
+
+display:none;
+
+}
+
+/* ===========================
+      WISH SECTION
+=========================== */
+
+#wishSection{
+
+margin-top:50px;
+
+animation:fadeWish .8s;
+
+}
+
+@keyframes fadeWish{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+        GIFT PAGE
+=========================== */
+
+.gift-container{
+
+padding:50px;
+
+}
+
+.gift-title{
+
+font-size:3rem;
+
+margin-bottom:15px;
+
+}
+
+.gift-grid{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:35px;
+
+margin-top:40px;
+
+}
+
+/* ===========================
+         FLIP CARD
+=========================== */
+
+.gift-card{
+
+height:320px;
+
+perspective:1200px;
+
+cursor:pointer;
+
+}
+
+.gift-inner{
+
+position:relative;
+
+width:100%;
+
+height:100%;
+
+transition:transform .8s;
+
+transform-style:preserve-3d;
+
+}
+
+.gift-card.flipped .gift-inner{
+
+transform:rotateY(180deg);
+
+}
+
+.gift-front,
+
+.gift-back{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+border-radius:25px;
+
+backface-visibility:hidden;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+padding:25px;
+
+box-shadow:
+
+0 15px 35px rgba(0,0,0,.15);
+
+}
+
+/* Front */
+
+.gift-front{
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#e7f5ff,
+
+#ffffff
+
+);
+
+}
+
+/* Back */
+
+.gift-back{
+
+transform:rotateY(180deg);
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#4ea8ff,
+
+#8fd2ff
+
+);
+
+color:white;
+
+}
+
+.gift-back h2{
+
+color:white;
+
+}
+
+.gift-icon{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+/* ===========================
+       PASSWORD POPUP
+=========================== */
+
+.password-modal{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+
+rgba(0,0,0,.45);
+
+backdrop-filter:blur(8px);
+
+z-index:9999;
+
+}
+
+.password-box{
+
+background:white;
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+width:min(420px,90%);
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.25);
+
+}
+
+.password-box input{
+
+width:100%;
+
+margin-top:20px;
+
+}
+
+.error-text{
+
+margin-top:15px;
+
+color:red;
+
+font-weight:600;
+
+}
+
+/* ===========================
+        QUOTE
+=========================== */
+
+.gift-quote{
+
+margin-top:40px;
+
+font-style:italic;
+
+font-size:1.2rem;
+
+color:#1f6db4;
+
+}
+/* ==========================================================
+   STYLE.CSS
+   Part 4
+   Memories • Timeline • Celebration • Popups
+   ========================================================== */
+
+
+/* ===========================
+      MEMORIES PAGE
+=========================== */
+
+.memories-container{
+
+padding:50px;
+
+}
+
+.memory-title{
+
+font-size:3.3rem;
+
+margin-bottom:20px;
+
+}
+
+.memory-intro{
+
+max-width:850px;
+
+margin:auto;
+
+margin-bottom:45px;
+
+}
+
+
+/* ===========================
+        PHOTO GALLERY
+=========================== */
+
+.photo-gallery{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.photo-card{
+
+background:rgba(255,255,255,.45);
+
+padding:18px;
+
+border-radius:22px;
+
+backdrop-filter:blur(12px);
+
+transition:.45s;
+
+box-shadow:
+
+0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.photo-card:hover{
+
+transform:
+
+translateY(-10px)
+
+scale(1.03);
+
+}
+
+.photo-card img{
+
+height:260px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+margin-bottom:15px;
+
+}
+
+
+/* ===========================
+        TIMELINE
+=========================== */
+
+.timeline{
+
+position:relative;
+
+margin:70px auto;
+
+max-width:900px;
+
+padding-left:40px;
+
+}
+
+.timeline::before{
+
+content:"";
+
+position:absolute;
+
+left:14px;
+
+top:0;
+
+width:4px;
+
+height:100%;
+
+background:#4aa7ff;
+
+border-radius:50px;
+
+}
+
+.timeline-item{
+
+position:relative;
+
+margin-bottom:45px;
+
+padding-left:40px;
+
+}
+
+.timeline-dot{
+
+position:absolute;
+
+left:-2px;
+
+top:10px;
+
+width:30px;
+
+height:30px;
+
+background:#4aa7ff;
+
+border:6px solid white;
+
+border-radius:50%;
+
+box-shadow:
+
+0 0 18px rgba(74,167,255,.45);
+
+}
+
+.timeline-content{
+
+background:white;
+
+padding:22px;
+
+border-radius:20px;
+
+box-shadow:
+
+0 10px 25px rgba(0,0,0,.1);
+
+transition:.35s;
+
+}
+
+.timeline-content:hover{
+
+transform:translateX(8px);
+
+}
+
+
+/* ===========================
+        INSIDE JOKES
+=========================== */
+
+.inside-jokes{
+
+margin-top:70px;
+
+}
+
+.jokes-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(240px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.joke-card{
+
+background:white;
+
+border-radius:22px;
+
+padding:30px;
+
+box-shadow:
+
+0 10px 25px rgba(0,0,0,.1);
+
+transition:.35s;
+
+}
+
+.joke-card:hover{
+
+transform:
+
+translateY(-8px);
+
+}
+
+.emoji{
+
+font-size:55px;
+
+margin-bottom:15px;
+
+}
+
+.closing-message{
+
+margin-top:60px;
+
+padding:30px;
+
+}
+
+
+/* ===========================
+      CELEBRATION PAGE
+=========================== */
+
+.celebration-card{
+
+padding:60px;
+
+}
+
+.celebration-title{
+
+font-size:4rem;
+
+margin-bottom:15px;
+
+}
+
+.celebration-intro{
+
+font-size:1.15rem;
+
+max-width:720px;
+
+margin:auto;
+
+}
+
+
+/* ===========================
+         POPUP
+=========================== */
+
+.popup{
+
+display:none;
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:
+
+rgba(0,0,0,.55);
+
+backdrop-filter:blur(8px);
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+z-index:99999;
+
+}
+
+.popup-content{
+
+position:relative;
+
+background:white;
+
+width:min(850px,95%);
+
+max-height:90vh;
+
+overflow-y:auto;
+
+padding:45px;
+
+border-radius:25px;
+
+animation:popupOpen .45s;
+
+}
+
+@keyframes popupOpen{
+
+from{
+
+opacity:0;
+
+transform:scale(.75);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+.close-popup{
+
+position:absolute;
+
+top:18px;
+
+right:24px;
+
+font-size:34px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+color:#4aa7ff;
+
+}
+
+.close-popup:hover{
+
+transform:scale(1.15);
+
+}
+
+
+/* ===========================
+      BIRTHDAY LETTER
+=========================== */
+
+.birthday-letter{
+
+text-align:left;
+
+line-height:2;
+
+font-size:1.08rem;
+
+}
+
+
+/* ===========================
+      SCORE POPUP
+=========================== */
+
+.score-grid{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(220px,1fr));
+
+gap:22px;
+
+margin-top:30px;
+
+}
+
+.score-card{
+
+background:
+
+linear-gradient(
+135deg,
+#eef8ff,
+#ffffff);
+
+padding:22px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.35s;
+
+box-shadow:
+
+0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.score-card:hover{
+
+transform:
+
+translateY(-8px)
+
+scale(1.03);
+
+}
+
+
+/* ===========================
+      LOVE COUNTER
+=========================== */
+
+.love-counter{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+margin:70px auto;
+
+width:min(1000px,95%);
+
+}
+
+.counter-card{
+
+background:white;
+
+padding:35px;
+
+border-radius:22px;
+
+text-align:center;
+
+box-shadow:
+
+0 12px 28px rgba(0,0,0,.12);
+
+transition:.35s;
+
+}
+
+.counter-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.counter-card h1{
+
+font-size:3rem;
+
+}
+
+
+/* ===========================
+      ENDING MESSAGE
+=========================== */
+
+.ending-message{
+
+text-align:center;
+
+margin:80px auto;
+
+max-width:900px;
+
+padding:40px;
+
+}
+
+.ending-message p{
+
+font-size:1.15rem;
+
+line-height:2;
+
+}
+
+
+/* ===========================
+      FOREVER SECTION
+=========================== */
+
+.forever-section{
+
+text-align:center;
+
+max-width:900px;
+
+margin:80px auto;
+
+padding:40px;
+
+}
+
+.forever-section p{
+
+font-size:1.15rem;
+
+line-height:2;
+
+}
+
+
+/* ===========================
+ PARTY POPPERS
+=========================== */
+
+.party-poppers{
+
+position:fixed;
+
+top:10px;
+
+left:0;
+
+width:100%;
+
+display:flex;
+
+justify-content:space-evenly;
+
+font-size:40px;
+
+pointer-events:none;
+
+animation:bounceParty 2.5s infinite;
+
+}
+
+@keyframes bounceParty{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(12px);
+
+}
+
+}
+
+
+/* ===========================
+ CONFETTI & FIREWORK HOLDERS
+=========================== */
+
+#confetti-container,
+#fireworks-container{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:9998;
+
+}
+/* ==========================================================
+   STYLE.CSS
+   Part 5
+   Responsive Design • Final Animations • UI Polish
+   ========================================================== */
+
+
+/* ===========================
+        PAGE TITLES
+=========================== */
+
+.main-title,
+.welcome-title,
+.cake-title,
+.gift-title,
+.memory-title,
+.celebration-title{
+
+text-shadow:
+
+0 5px 20px rgba(74,167,255,.35);
+
+animation:titleGlow 3s infinite alternate;
+
+}
+
+@keyframes titleGlow{
+
+0%{
+
+text-shadow:
+
+0 0 15px rgba(74,167,255,.3);
+
+}
+
+100%{
+
+text-shadow:
+
+0 0 35px rgba(74,167,255,.7);
+
+}
+
+}
+
+
+/* ===========================
+     MAIN CARD HOVER
+=========================== */
+
+.main-card{
+
+animation:fadeUp 1s;
+
+}
+
+.main-card:hover{
+
+transform:
+
+translateY(-8px);
+
+}
+
+
+/* ===========================
+      PHOTO SHADOW
+=========================== */
+
+.photo-card img{
+
+transition:.5s;
+
+}
+
+.photo-card img:hover{
+
+transform:scale(1.08);
+
+box-shadow:
+
+0 20px 35px rgba(0,0,0,.25);
+
+}
+
+
+/* ===========================
+     BUTTON RIPPLE EFFECT
+=========================== */
+
+.start-btn,
+.next-btn,
+.birthday-btn,
+.secondary-btn{
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.start-btn::after,
+.next-btn::after,
+.birthday-btn::after,
+.secondary-btn::after{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:120%;
+
+height:100%;
+
+background:
+
+rgba(255,255,255,.25);
+
+transform:skewX(-30deg);
+
+transition:.7s;
+
+}
+
+.start-btn:hover::after,
+.next-btn:hover::after,
+.birthday-btn:hover::after,
+.secondary-btn:hover::after{
+
+left:130%;
+
+}
+
+
+/* ===========================
+       GLASS SHINE
+=========================== */
+
+.glass-card{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.glass-card::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:80%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.35),
+
+transparent
+
+);
+
+transform:skewX(-25deg);
+
+animation:glassShine 8s infinite;
+
+}
+
+@keyframes glassShine{
+
+0%{
+
+left:-120%;
+
+}
+
+100%{
+
+left:140%;
+
+}
+
+}
+
+
+/* ===========================
+      SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#eef8ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#4aa7ff;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#1e87ff;
+
+}
+
+
+/* ===========================
+      SELECTION
+=========================== */
+
+::selection{
+
+background:#4aa7ff;
+
+color:white;
+
+}
+
+
+/* ===========================
+      LINK STYLE
+=========================== */
+
+a{
+
+color:inherit;
+
+text-decoration:none;
+
+}
+
+
+/* ===========================
+      MOBILE
+=========================== */
+
+@media(max-width:992px){
+
+.glass-card{
+
+padding:35px;
+
+margin:40px auto;
+
+}
+
+h1{
+
+font-size:2.7rem;
+
+}
+
+.cake{
+
+transform:scale(.9);
+
+}
+
+.photo-gallery{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+.score-grid{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+h1{
+
+font-size:2.3rem;
+
+}
+
+h2{
+
+font-size:1.4rem;
+
+}
+
+p{
+
+font-size:1rem;
+
+}
+
+.glass-card{
+
+padding:25px;
+
+}
+
+.photo-gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.gift-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.jokes-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.score-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.love-counter{
+
+grid-template-columns:1fr;
+
+}
+
+.timeline{
+
+padding-left:25px;
+
+}
+
+.timeline::before{
+
+left:10px;
+
+}
+
+.timeline-dot{
+
+left:-5px;
+
+}
+
+.music-btn{
+
+bottom:15px;
+
+right:15px;
+
+padding:12px 18px;
+
+font-size:.9rem;
+
+}
+
+.balloon{
+
+transform:scale(.8);
+
+}
+
+}
+
+
+@media(max-width:480px){
+
+body{
+
+font-size:15px;
+
+}
+
+h1{
+
+font-size:2rem;
+
+}
+
+.signature{
+
+font-size:1.7rem;
+
+}
+
+.start-btn,
+.next-btn,
+.birthday-btn,
+.secondary-btn{
+
+width:100%;
+
+margin:10px 0;
+
+}
+
+textarea{
+
+height:180px;
+
+}
+
+input{
+
+width:100%;
+
+}
+
+.cake{
+
+transform:scale(.75);
+
+}
+
+.popup-content{
+
+padding:25px;
+
+}
+
+}
+
+
+/* ===========================
+      DESKTOP LARGE
+=========================== */
+
+@media(min-width:1400px){
+
+.glass-card{
+
+max-width:1050px;
+
+}
+
+}
+
+
+/* ===========================
+      SMOOTH FADE
+=========================== */
+
+.fade-in{
+
+animation:fadeIn 1s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+
+/* ===========================
+      FLOAT EFFECT
+=========================== */
+
+.float{
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ===========================
+      PULSE EFFECT
+=========================== */
+
+.pulse{
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ===========================
+      FINAL MESSAGE
+=========================== */
+
+.ending-message h1{
+
+margin-bottom:25px;
+
+}
+
+.footer-text{
+
+margin-top:60px;
+
+padding-bottom:40px;
+
+}

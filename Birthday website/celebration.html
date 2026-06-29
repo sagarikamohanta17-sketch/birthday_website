@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+
+        🎉 Happy Birthday Baba ❤️
+
+    </title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="celebration-page">
+
+    <!-- Animated Background -->
+
+    <div class="background-animation"></div>
+
+    <!-- Fireworks -->
+
+    <div id="fireworks-container"></div>
+
+    <!-- Confetti -->
+
+    <div id="confetti-container"></div>
+
+    <!-- Floating Hearts -->
+
+    <div class="hearts">
+
+        <span>❤️</span>
+        <span>💙</span>
+        <span>🤍</span>
+        <span>❤️</span>
+        <span>💙</span>
+        <span>🤍</span>
+        <span>❤️</span>
+
+    </div>
+
+    <!-- Floating Balloons -->
+
+    <div class="balloons">
+
+        <div class="balloon blue"></div>
+        <div class="balloon white"></div>
+        <div class="balloon sky"></div>
+        <div class="balloon blue"></div>
+        <div class="balloon white"></div>
+
+    </div>
+
+    <!-- Sparkles -->
+
+    <div class="sparkles">
+
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+
+    </div>
+
+    <!-- Main Celebration Card -->
+
+    <section class="glass-card celebration-card">
+
+        <h3>
+
+            🎂 Happy Birthday 🎂
+
+        </h3>
+
+        <h1 class="celebration-title">
+
+            My Baba ❤️
+
+        </h1>
+
+        <p class="celebration-intro">
+
+            Congratulations!
+
+            <br><br>
+
+            You've reached the final surprise.
+
+            <br><br>
+
+            But before you finish...
+
+            there's one last message waiting for you.
+
+            ❤️
+
+        </p>
+
+        <button
+
+            id="openMessage"
+
+            class="birthday-btn">
+
+            Open My Birthday Letter ❤️
+
+        </button>
+
+        <br><br>
+
+        <button
+
+            id="showScore"
+
+            class="secondary-btn">
+
+            View Birthday Scorecard 🏆
+
+        </button>
+
+    </section>
+
+    <!-- Birthday Letter Popup -->
+
+    <div
+        id="messagePopup"
+        class="popup">
+
+        <div class="popup-content">
+
+            <span
+                class="close-popup"
+                id="closeMessage">
+
+                &times;
+
+            </span>
+
+            <h1>
+
+                ❤️ Happy Birthday Baba ❤️
+
+            </h1>
+
+            <p class="birthday-letter">
+
+                My Dearest Baba,
+
+                <br><br>
+
+                Every birthday of yours is my favourite celebration because
+                it reminds me how lucky I am to have you in my life.
+
+                <br><br>
+
+                Thank you for loving me,
+                understanding me,
+                making me laugh,
+                teasing me,
+                supporting me,
+                and standing beside me through everything.
+
+                <br><br>
+
+                Thank you for becoming
+                not just my husband,
+
+                but also
+
+                my best friend,
+
+                my home,
+
+                my safe place,
+
+                and my
+
+                <strong>
+
+                    Permanent Roommate ❤️
+
+                </strong>
+
+                <br><br>
+
+                I wish you endless happiness,
+
+                good health,
+
+                exciting adventures,
+
+                success in everything,
+
+                and a lifetime filled with our laughter.
+
+                <br><br>
+
+                No matter where life takes us,
+
+                I promise to always hold your hand,
+
+                annoy you,
+
+                laugh with you,
+
+                travel with you,
+
+                and love you forever.
+
+                ❤️
+
+                <br><br>
+
+                Happy Birthday once again,
+
+                my Baba.
+
+                <br><br>
+
+                Forever Yours,
+
+                <br>
+
+                <span class="signature">
+
+                    ❤️ Samo ❤️
+
+                </span>
+
+            </p>
+
+        </div>
+
+    </div>
+    <!-- =========================
+         Birthday Scorecard Popup
+    ========================== -->
+
+    <div
+        id="scorePopup"
+        class="popup">
+
+        <div class="popup-content score-popup">
+
+            <span
+                class="close-popup"
+                id="closeScore">
+
+                &times;
+
+            </span>
+
+            <h1>
+
+                🏆 Baba's Birthday Scorecard 🏆
+
+            </h1>
+
+            <div class="score-grid">
+
+                <div class="score-card">
+
+                    <h2>
+
+                        ❤️ Love Level
+
+                    </h2>
+
+                    <p>
+
+                        ∞ Infinity
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        🤗 Hugs Received
+
+                    </h2>
+
+                    <p>
+
+                        Unlimited
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        😘 Kisses Earned
+
+                    </h2>
+
+                    <p>
+
+                        Unlimited
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        😂 Leg Pulling
+
+                    </h2>
+
+                    <p>
+
+                        Daily 😄
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        🍽 Dinner Dates
+
+                    </h2>
+
+                    <p>
+
+                        Many More Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        ✈ Trips Together
+
+                    </h2>
+
+                    <p>
+
+                        Lifetime Pass ❤️
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        🏅 Best Husband Award
+
+                    </h2>
+
+                    <p>
+
+                        Winner Forever
+
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <h2>
+
+                        ❤️ Permanent Roommate
+
+                    </h2>
+
+                    <p>
+
+                        Forever & Ever
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+          Celebration Quote
+    ========================== -->
+
+    <section class="celebration-quote">
+
+        <h2>
+
+            ❤️
+
+            "Every moment with you
+
+            becomes my favourite memory."
+
+            ❤️
+
+        </h2>
+
+        <p>
+
+            Thank you for filling my life
+            with laughter,
+            adventures,
+            love,
+            and endless happiness.
+
+        </p>
+
+    </section>
+
+    <!-- =========================
+          Party Poppers
+    ========================== -->
+
+    <div class="party-poppers">
+
+        <span>🎉</span>
+        <span>🎊</span>
+        <span>🥳</span>
+        <span>🎉</span>
+        <span>🎊</span>
+        <span>🥳</span>
+
+    </div>
+
+    <!-- =========================
+          Floating Stars
+    ========================== -->
+
+    <div class="stars">
+
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+
+    </div>
+
+    <!-- =========================
+          Music
+    ========================== -->
+
+    <audio
+        id="bgMusic"
+        loop>
+
+        <source
+            src="music/birthday.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <button
+        id="musicBtn"
+        class="music-btn">
+
+        🎵 Play / Pause Music
+
+    </button>
+    <!-- ==========================================
+            Forever Together Section
+    =========================================== -->
+
+    <section class="forever-section">
+
+        <h1>
+
+            💙 Forever Together 💙
+
+        </h1>
+
+        <p>
+
+            Baba,
+
+            <br><br>
+
+            Life has given me many beautiful gifts,
+
+            but the most precious one is YOU.
+
+            <br><br>
+
+            Thank you for choosing me,
+
+            loving me,
+
+            supporting me,
+
+            making me laugh,
+
+            and making every ordinary day
+
+            feel extraordinary.
+
+            <br><br>
+
+            I hope this little surprise
+
+            made you smile,
+
+            because your smile
+
+            is my favourite thing
+
+            in this whole world.
+
+        </p>
+
+    </section>
+
+    <!-- Love Counter -->
+
+    <section class="love-counter">
+
+        <div class="counter-card">
+
+            <h2>
+
+                ❤️ Love Meter ❤️
+
+            </h2>
+
+            <h1>
+
+                ∞
+
+            </h1>
+
+            <p>
+
+                Infinite Love
+
+            </p>
+
+        </div>
+
+        <div class="counter-card">
+
+            <h2>
+
+                🤗 Hugs Left
+
+            </h2>
+
+            <h1>
+
+                Unlimited
+
+            </h1>
+
+            <p>
+
+                Redeem Anytime
+
+            </p>
+
+        </div>
+
+        <div class="counter-card">
+
+            <h2>
+
+                😘 Kisses Remaining
+
+            </h2>
+
+            <h1>
+
+                Endless
+
+            </h1>
+
+            <p>
+
+                Valid Forever
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Final Quote -->
+
+    <section class="ending-message">
+
+        <h1>
+
+            ❤️ Happy Birthday Once Again ❤️
+
+        </h1>
+
+        <h2>
+
+            My Baba
+
+        </h2>
+
+        <p>
+
+            I wish every dream of yours
+
+            comes true.
+
+            <br><br>
+
+            May this year bring
+
+            happiness,
+
+            success,
+
+            good health,
+
+            exciting adventures,
+
+            and countless memories
+
+            for both of us.
+
+            <br><br>
+
+            No matter how old we become,
+
+            I promise
+
+            to keep annoying you,
+
+            teasing you,
+
+            travelling with you,
+
+            and loving you forever.
+
+            ❤️
+
+        </p>
+
+        <h2>
+
+            Forever Your
+
+            <br>
+
+            ❤️ Samo ❤️
+
+        </h2>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer-text">
+
+        <h2>
+
+            🎂 Happy Birthday Baba 🎂
+
+        </h2>
+
+        <p>
+
+            Thank you for visiting
+
+            this little world
+
+            created with endless love.
+
+        </p>
+
+        <p>
+
+            © 2026
+
+            Made with ❤️
+
+            by Samo
+
+        </p>
+
+    </footer>
+
+    <!-- Background Music -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

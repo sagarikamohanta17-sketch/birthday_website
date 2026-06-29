@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Blow the Birthday Candle ❤️
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="cake-page">
+
+    <!-- Animated Background -->
+
+    <div class="background-animation"></div>
+
+    <!-- Floating Hearts -->
+
+    <div class="hearts">
+
+        <span>❤️</span>
+        <span>💙</span>
+        <span>🤍</span>
+        <span>❤️</span>
+        <span>💙</span>
+        <span>🤍</span>
+        <span>❤️</span>
+
+    </div>
+
+    <!-- Sparkles -->
+
+    <div class="sparkles">
+
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+
+    </div>
+
+    <!-- Floating Balloons -->
+
+    <div class="balloons">
+
+        <div class="balloon blue"></div>
+        <div class="balloon white"></div>
+        <div class="balloon sky"></div>
+        <div class="balloon blue"></div>
+
+    </div>
+
+    <!-- Main Card -->
+
+    <section class="glass-card cake-container">
+
+        <h1 class="cake-title">
+
+            🎂 Make A Birthday Wish Baba ❤️
+
+        </h1>
+
+        <p class="cake-text">
+
+            Before opening the surprises,
+
+            <br><br>
+
+            Close your eyes...
+
+            <br>
+
+            Make your biggest birthday wish...
+
+            <br><br>
+
+            Then blow out the candle.
+
+        </p>
+
+        <!-- Cake -->
+
+        <div class="cake">
+
+            <!-- Candle -->
+
+            <div class="candle">
+
+                <div class="flame" id="flame"></div>
+
+                <div class="wick"></div>
+
+            </div>
+
+            <!-- Top Layer -->
+
+            <div class="layer top-layer">
+
+                <div class="icing"></div>
+
+            </div>
+
+            <!-- Middle Layer -->
+
+            <div class="layer middle-layer">
+
+                <div class="icing"></div>
+
+            </div>
+
+            <!-- Bottom Layer -->
+
+            <div class="layer bottom-layer">
+
+                <div class="icing"></div>
+
+            </div>
+
+            <!-- Cake Plate -->
+
+            <div class="plate"></div>
+
+        </div>
+
+        <br>
+
+        <button
+            id="blowBtn"
+            class="birthday-btn">
+
+            🕯 Blow Candle
+
+        </button>
+
+        <br><br>
+
+        <small>
+
+            (Desktop users can click the button.
+            Later we'll also enable microphone blowing.)
+
+        </small>
+
+        <br><br>
+
+        <div
+            id="wishSection"
+            style="display:none;">
+
+            <h2>
+
+                🎉 Wish Successfully Made!
+
+            </h2>
+
+            <p>
+
+                Baba,
+
+                what did you wish for?
+
+                ❤️
+
+            </p>
+
+            <textarea
+
+                id="wish"
+
+                rows="6"
+
+                placeholder="Type your birthday wish here...">
+
+            </textarea>
+
+            <br><br>
+
+            <button
+
+                id="saveWish"
+
+                class="birthday-btn">
+
+                Save My Wish ❤️
+
+            </button>
+
+            <br><br>
+
+            <p
+
+                id="savedMessage"
+
+                style="display:none;">
+
+                ❤️
+
+                Your wish has been safely stored.
+
+                May every dream come true!
+
+            </p>
+
+            <br>
+
+            <a
+
+                id="nextPage"
+
+                href="gift.html"
+
+                class="next-btn"
+
+                style="display:none;">
+
+                Open My Secret Gifts 🎁
+
+            </a>
+
+        </div>
+        <!-- Celebration Effects -->
+
+        <div id="confetti-container"></div>
+
+        <div id="fireworks-container"></div>
+
+        <!-- Music Control -->
+
+        <div class="music-control">
+
+            <button id="musicBtn" class="music-btn">
+
+                🎵 Play / Pause Music
+
+            </button>
+
+            <audio id="bgMusic" loop>
+
+                <source src="music/birthday.mp3" type="audio/mpeg">
+
+            </audio>
+
+        </div>
+
+    </section>
+
+    <!-- Floating Birthday Quotes -->
+
+    <div class="birthday-quotes">
+
+        <p>"Every birthday of yours is my favourite celebration. ❤️"</p>
+
+        <p>"Forever grateful to call you my Permanent Roommate."</p>
+
+    </div>
+
+    <!-- Decorative Stars -->
+
+    <div class="stars">
+
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer class="footer-text">
+
+        Made with endless love ❤️
+
+        <br>
+
+        <span>
+
+            — Your Samo —
+
+        </span>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
